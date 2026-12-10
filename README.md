@@ -1,4 +1,4 @@
-# 🇳🇬 Financial Inclusion in Nigeria: EFInA Access to Financial Services (A2F) 2026 Dashboard
+# Financial Inclusion in Nigeria: EFInA Access to Financial Services (A2F) 2026 Dashboard
 
 ![Power BI](https://img.shields.io/badge/Power%20BI-Dashboard-F2C811?logo=powerbi&logoColor=black)
 ![DAX](https://img.shields.io/badge/DAX-Weighted%20measures-288461)
@@ -6,7 +6,6 @@
 ![Survey](https://img.shields.io/badge/Survey-EFInA%20A2F%202026-0B6E4F)
 ![Respondents](https://img.shields.io/badge/Respondents-24%2C916-blue)
 ![Pages](https://img.shields.io/badge/Report%20pages-6-informational)
-![Status](https://img.shields.io/badge/Status-In%20progress-yellow)
 
 > **A six-page Power BI dashboard that turns the EFInA Access to Financial Services in Nigeria (A2F) 2026 survey into a weighted, population-level view of financial inclusion, geography, demographics, income and household conditions, and financial health. It covers 24,916 Nigerian adults, who represent about 119.3 million people once the survey weights are applied.**
 
@@ -369,8 +368,8 @@ The `.pbix` file is deliberately **not** included: it embeds the respondent-leve
 
 ## About the Author
 
-**[Ayomide Adewoye]**
-[BSc Statistics, data analyst, and someone who checks the numbers twice before building the chart.]
+**Ayomide Adewoye**
+BSc Statistics, data analyst, and someone who checks the numbers twice before building the chart.
 
 [![linkedin.com/in/ayomide-adewoye-03b736323](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/your-handle)
 [![github.com/adewoyeayomide1-oss](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github)](https://github.com/your-handle)
